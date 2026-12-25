@@ -1,4 +1,31 @@
-# Dot
+<div align="center">
+
+# ● Dot
+
+**Своя операционная система на Rust для Nothing Phone (3a): загружается в оперативную память, ничего не прошивает**
+
+<img src="https://img.shields.io/badge/Rust-no__std-000?style=flat-square&logo=rust">
+<img src="https://img.shields.io/badge/arch-AArch64-0A84FF?style=flat-square">
+<img src="https://img.shields.io/badge/SoC-Snapdragon_7s_Gen_3-E41F26?style=flat-square&logo=qualcomm&logoColor=white">
+<img src="https://img.shields.io/badge/display-120_Hz-8E44AD?style=flat-square">
+<img src="https://img.shields.io/badge/boot-fastboot_boot_(RAM)-34C759?style=flat-square">
+
+<br><br>
+<img src="docs/lock.png" width="260" alt="Домашний экран">&nbsp;&nbsp;&nbsp;
+<img src="docs/home.png" width="260" alt="Виджеты">
+
+</div>
+
+## ✨ Что внутри
+- **Своё ядро:** вытесняющий планировщик, процессы в пользовательском режиме (EL0) с отдельным адресным пространством, обмен сообщениями как Mach ports, права для каждого процесса.
+- **Свой графический сервер:** слои, анимации на пружинах, эффект «жидкого стекла», экран блокировки, пункт управления, переключатель приложений, 120 Гц без разрывов, виброотклик.
+- **Приложения:** Настройки, Калькулятор, Таймер, Секундомер, Рисование, Змейка, Кирпичи, Задачи (потоки и нагрузка на CPU), Журнал.
+- **Разработка без перезагрузок:** `tools/live.sh` обновляет приложения на работающем телефоне примерно за 0,4 секунды, `tools/reload.sh` меняет ядро прямо на ходу.
+- **Безопасно для телефона:** загрузка через `fastboot boot`, разделы не трогаются.
+
+> Сделано в паре с ИИ (Claude Code): архитектура, отладка на реальном железе, итерации по скриншотам.
+
+## 🧭 Подробно
 
 A minimal bare-metal OS in Rust for the Nothing Phone (3a) (SM7635), booted from
 RAM with `fastboot boot`. Nothing is ever flashed.
