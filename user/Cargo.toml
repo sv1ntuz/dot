@@ -1,0 +1,23 @@
+[package]
+name = "dotuser"
+version = "0.5.0"
+edition = "2024"
+
+[workspace]
+
+[[bin]]
+name = "dotuser"
+path = "src/main.rs"
+test = false
+bench = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+debug = false
+overflow-checks = false
+
+[features]
+sdk = []

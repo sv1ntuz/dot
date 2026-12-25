@@ -1,0 +1,13 @@
+[package]
+name = "dot-sim"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[[bin]]
+name = "dot-sim"
+path = "src/main.rs"
+
+[features]
+sdk = []
