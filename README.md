@@ -16,6 +16,12 @@
 
 </div>
 
+> **In English.** Dot is my own operating system written in Rust (no_std, AArch64) for the Nothing Phone (3a).
+> It boots straight into RAM with `fastboot boot`, so the phone's Android stays untouched. It has its own kernel
+> with processes, a compositor with a frosted-glass UI and 120 Hz page flips, haptics, and a set of phone apps.
+> A live-update tool swaps the running system without a reboot. Built together with Claude Code.
+
+
 ## ✨ Что внутри
 - **Своё ядро:** вытесняющий планировщик, процессы в пользовательском режиме (EL0) с отдельным адресным пространством, обмен сообщениями как Mach ports, права для каждого процесса.
 - **Свой графический сервер:** слои, анимации на пружинах, эффект «жидкого стекла», экран блокировки, пункт управления, переключатель приложений, 120 Гц без разрывов, виброотклик.
